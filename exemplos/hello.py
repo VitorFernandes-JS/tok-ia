@@ -1,14 +1,14 @@
-# Introducao ao Tok IA
-# Este script demonstra conceitos basicos de IA
+# Introdução ao Tok IA
+# Este script demonstra conceitos básicos de IA
 
 
 def saudar(nome):
-    """Retorna uma saudacao personalizada."""
+    """Retorna uma saudação personalizada."""
     return f"Olá, {nome}! Bem-vindo ao Tok IA."
 
 
 def calcular_media(valores):
-    """Calcula a media aritmetica de uma lista de valores."""
+    """Calcula a média aritmética de uma lista de valores."""
     if not valores:
         return 0
     return sum(valores) / len(valores)
